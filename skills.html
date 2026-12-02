@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<!--
+  ====================================================
+  Fail    : skills.html
+  Projek  : IMD318 Individual Project – Personal Resume Website
+  Owner   : Mohamad Ariff Farihin bin Rosli (UiTM ID: 2024802136)
+  Created : 30 November 2026
+  ====================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Mohamad Ariff Farihin bin Rosli">
+  <meta name="description" content="Skills and hobbies.">
+  <title>Skills & Hobbies | Mohamad Ariff Farihin bin Rosli | Neon Resume</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <!-- Neon fonts (Google Fonts). If offline, system fonts are used -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="skills">
+  <div id="progress"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">ARIPOO<span>.</span>WEBSITE</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="skills.html" aria-current="page">Skills &amp; Hobbies</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="family.html">Family</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="reflection.html">Reflection</a></li>
+          <li><a href="sitemap.html">Site Map</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button id="fontMinus" aria-label="Decrease text size">A-</button>
+        <button id="fontPlus" aria-label="Increase text size">A+</button>
+        <button id="glowBtn" aria-label="Toggle glow" title="Toggle glow">⚡</button>
+        <button id="textBtn" aria-label="Text-only mode" title="Text-only mode (no images/animation)">Aa</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only">Search this site</label>
+          <input type="search" id="searchInput" placeholder="Search pages..." autocomplete="off">
+          <ul id="search-results" aria-live="polite"></ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+    <nav class="breadcrumb container" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li>Skills & Hobbies</li></ol></nav>
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="main" class="container">
+    <div class="page-title"><h1 class="neon-text">Skills &amp; Hobbies</h1><p>What I can do and love to do</p></div>
+
+    <section class="grid grid-2">
+      <div class="card">
+        <h2>💻 Technical Skills</h2>
+        <div class="skill"><div class="skill-top"><span>HTML5</span><span>90%</span></div><div class="bar" role="img" aria-label="HTML5 90 percent"><span data-level="90"></span></div></div><div class="skill"><div class="skill-top"><span>CSS3</span><span>80%</span></div><div class="bar" role="img" aria-label="CSS3 80 percent"><span data-level="80"></span></div></div><div class="skill"><div class="skill-top"><span>JavaScript</span><span>55%</span></div><div class="bar" role="img" aria-label="JavaScript 55 percent"><span data-level="55"></span></div></div><div class="skill"><div class="skill-top"><span>Microsoft Office</span><span>85%</span></div><div class="bar" role="img" aria-label="Microsoft Office 85 percent"><span data-level="85"></span></div></div><div class="skill"><div class="skill-top"><span>Canva / Design</span><span>75%</span></div><div class="bar" role="img" aria-label="Canva / Design 75 percent"><span data-level="75"></span></div></div>
+      </div>
+      <div class="card">
+        <h2>🤝 Soft Skills</h2>
+        <div class="skill"><div class="skill-top"><span>Communication</span><span>85%</span></div><div class="bar" role="img" aria-label="Communication 85 percent"><span data-level="85"></span></div></div><div class="skill"><div class="skill-top"><span>Teamwork</span><span>90%</span></div><div class="bar" role="img" aria-label="Teamwork 90 percent"><span data-level="90"></span></div></div><div class="skill"><div class="skill-top"><span>Time Management</span><span>80%</span></div><div class="bar" role="img" aria-label="Time Management 80 percent"><span data-level="80"></span></div></div><div class="skill"><div class="skill-top"><span>Problem Solving</span><span>75%</span></div><div class="bar" role="img" aria-label="Problem Solving 75 percent"><span data-level="75"></span></div></div>
+        <h3>Languages</h3>
+        <span class="tag">Malay – Fluent</span><span class="tag">English – Intermediate</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🎮 Hobbies &amp; Interests</h2>
+      <ul class="list-star">
+        <li>Listening to chill &amp; music</li>
+        <li>Go to the gym</li>
+        <li>Sleep happily</li>
+        <li>Watching movies</li>
+        <li>Playing sports with friends</li>
+      </ul>
+      <div class="gallery">
+        <figure><img src="images/hobby1.jpg" alt="Listening to music" loading="lazy"><figcaption>Music</figure>
+        <figure><img src="images/hobby2.jpg" alt="Playing games" loading="lazy"><figcaption>Gaming</figure>
+        <figure><img src="images/hobby3.jpg" alt="Designing posters" loading="lazy"><figcaption>Sleeping</figure>
+        <figure><img src="images/hobby4.jpg" alt="Watching movies" loading="lazy"><figcaption>Movies</figure>
+        <figure><img src="images/hobby5.jpg" alt="Playing sports" loading="lazy"><figcaption>Gym</figure>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🧰 Tools I Use</h2>
+      <ul class="list-diamond">
+        <li>Notepad++ / VS Code</li>
+        <li>GitHub &amp; Git</li>
+        <li>Figma / Canva</li>
+        <li>Microsoft Word, Excel &amp; PowerPoint</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>🔗 Learning Resources (External Links)</h2>
+      <div class="thumb-links">
+        <a href="https://www.w3schools.com/" target="_blank" rel="noopener"><img src="images/thumb-w3schools.svg" alt=""><span><strong>W3Schools</strong><br>HTML/CSS tutorials ↗</span></a>
+        <a href="https://developer.mozilla.org/" target="_blank" rel="noopener"><img src="images/thumb-mdn.svg" alt=""><span><strong>MDN Web Docs</strong><br>Web reference ↗</span></a>
+        <a href="https://github.com/ariffrosli674-sketch" target="_blank" rel="noopener"><img src="images/thumb-github.svg" alt=""><span><strong>GitHub</strong><br>Project hosting ↗</span></a>
+        <a href="https://www.uitm.edu.my" target="_blank" rel="noopener"><img src="images/thumb-uitm.svg" alt=""><span><strong>UiTM</strong><br>Official website ↗</span></a>
+      </div>
+    </section>
+
+    <div id="lightbox" role="dialog" aria-label="Enlarged image view"><button aria-label="Close">×</button><img src="" alt=""><p></p></div>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 <strong>Mohamad Ariff Farihin bin Rosli</strong> – Diploma student, Universiti Teknologi MARA (UiTM). This website is an individual project for
+        <abbr title="Introduction to Web Content Management &amp; Design">IMD318</abbr> and I am fully responsible for its content.
+        <br><span>Statement of responsibility: This website was created by Mohamad Ariff Farihin bin Rosli (UiTM ID 2024802136) using a text editor only.</span></p>
+      <div class="socials">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="Instagram"></a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><img src="images/icon-tiktok.svg" alt="TikTok"></a>
+        <a href="https://github.com/ariffrosli674-sketch" target="_blank" rel="noopener" aria-label="GitHub"><img src="images/icon-github.svg" alt="GitHub"></a>
+        <a href="mailto:2024802136@student.uitm.edu.my" aria-label="Email"><img src="images/icon-email.svg" alt="Email"></a>
+      </div>
+      <div class="dates">
+        <span>📅 Created: 30 November 2026</span>
+        <span>🔄 Last updated: 30 November 2026</span>
+        <span>🗂️ Data collected: November 2026</span>
+        <span>👁️ Your visits: <strong id="visits">1</strong></span>
+        <a href="#top">⬆ Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Back to top">↑</button>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

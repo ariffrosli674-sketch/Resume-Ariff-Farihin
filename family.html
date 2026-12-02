@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!--
+  ====================================================
+  Fail    : family.html
+  Projek  : IMD318 Individual Project – Personal Resume Website
+  Owner   : Mohamad Ariff Farihin bin Rosli (UiTM ID: 2024802136)
+  Created : 30 November 2026
+  ====================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Mohamad Ariff Farihin bin Rosli">
+  <meta name="description" content="My family.">
+  <title>Family | Mohamad Ariff Farihin bin Rosli | Neon Resume</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <!-- Neon fonts (Google Fonts). If offline, system fonts are used -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="family">
+  <div id="progress"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">ARIPOO<span>.</span>WEBSITE</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="skills.html">Skills &amp; Hobbies</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="family.html" aria-current="page">Family</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="reflection.html">Reflection</a></li>
+          <li><a href="sitemap.html">Site Map</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button id="fontMinus" aria-label="Decrease text size">A-</button>
+        <button id="fontPlus" aria-label="Increase text size">A+</button>
+        <button id="glowBtn" aria-label="Toggle glow" title="Toggle glow">⚡</button>
+        <button id="textBtn" aria-label="Text-only mode" title="Text-only mode (no images/animation)">Aa</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only">Search this site</label>
+          <input type="search" id="searchInput" placeholder="Search pages..." autocomplete="off">
+          <ul id="search-results" aria-live="polite"></ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+    <nav class="breadcrumb container" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li>Family</li></ol></nav>
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="main" class="container">
+    <div class="page-title"><h1 class="neon-text">Family</h1><p>The people I love the most</p></div>
+
+    <section class="card reveal">
+      <h2>👪 Family Members</h2>
+      <div class="table-wrap"><table>
+        <caption>Table 5: Family information</caption>
+        <thead><tr><th>Relationship</th><th>Name</th><th>Age</th><th>Occupation</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Father</th><td>Rosli bin Mohd Samsi</td><td>58</td><td>Businessman</td></tr>
+          <tr><th scope="row">Mother</th><td>Rosma Arzila binti Yazid</td><td>48</td><td>House wife</td></tr>
+          <tr><th scope="row">Older Brother</th><td>Mohamad Aliff Farhan bin Rosli</td><td>28</td><td>Businessman</td></tr>
+          <tr><th scope="row">Older Sister</th><td>Farra Alia binti Rosli</td><td>26</td><td>Software worker</td></tr>
+          <tr><th scope="row">Me</th><td>Mohamad Ariff Farihin bin Rosli</td><td>20</td><td>Student</td></tr>
+        </tbody>
+        <tfoot><tr><td colspan="4">Total family members: 5</td></tr></tfoot>
+      </table></div>
+    </section>
+    <section class="card reveal">
+      <h2>📸 Family Photos</h2>
+      <p>Click a photo to enlarge it.</p>
+      <div class="gallery">
+        <figure><img src="images/family1.jpg" alt="Family photo" loading="lazy"><figcaption>Our family</figcaption></figure>
+        <figure><img src="images/family2.jpg" alt="My parents" loading="lazy"><figcaption>My parents</figcaption></figure>
+        <figure><img src="images/family3.jpg" alt="Me and my siblings" loading="lazy"><figcaption>Raya family pic</figcaption></figure>
+      </div>
+    </section>
+    <section class="card">
+      <h2>💜 Words for My Family</h2>
+      <blockquote>Thank you for the prayers, support and sacrifices that never stop.</blockquote>
+      <ul class="list-neon"><li>Family dinner every weekend</li><li>Annual family holiday</li><li>Working together during festive seasons</li></ul>
+    </section>
+
+    <div id="lightbox" role="dialog" aria-label="Enlarged image view"><button aria-label="Close">×</button><img src="" alt=""><p></p></div>
+
+  </main>
+
+ <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 <strong>Mohamad Ariff Farihin bin Rosli</strong> – Diploma student, Universiti Teknologi MARA (UiTM). This website is an individual project for
+        <abbr title="Introduction to Web Content Management &amp; Design">IMD318</abbr> and I am fully responsible for its content.
+        <br><span>Statement of responsibility: This website was created by Mohamad Ariff Farihin bin Rosli (UiTM ID 2024802136) using a text editor only.</span></p>
+      <div class="socials">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="Instagram"></a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><img src="images/icon-tiktok.svg" alt="TikTok"></a>
+        <a href="https://github.com/ariffrosli674-sketch" target="_blank" rel="noopener" aria-label="GitHub"><img src="images/icon-github.svg" alt="GitHub"></a>
+        <a href="mailto:2024802136@student.uitm.edu.my" aria-label="Email"><img src="images/icon-email.svg" alt="Email"></a>
+      </div>
+      <div class="dates">
+        <span>📅 Created: 30 November 2026</span>
+        <span>🔄 Last updated: 30 November 2026</span>
+        <span>🗂️ Data collected: November 2026</span>
+        <span>👁️ Your visits: <strong id="visits">1</strong></span>
+        <a href="#top">⬆ Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Back to top">↑</button>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!--
+  ====================================================
+  Fail    : biodata.html
+  Projek  : IMD318 Individual Project – Personal Resume Website
+  Owner   : Mohamad Ariff Farihin bin Rosli (UiTM ID: 2024802136)
+  Created : 30 November 2026
+  ====================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Mohamad Ariff Farihin bin Rosli">
+  <meta name="description" content="Full personal information.">
+  <title>Biodata | Mohamad Ariff Farihin bin Rosli | Neon Resume</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <!-- Neon fonts (Google Fonts). If offline, system fonts are used -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="biodata">
+  <div id="progress"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">ARIPOO<span>.</span>WEBSITE</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html" aria-current="page">Biodata</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="skills.html">Skills &amp; Hobbies</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="family.html">Family</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="reflection.html">Reflection</a></li>
+          <li><a href="sitemap.html">Site Map</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button id="fontMinus" aria-label="Decrease text size">A-</button>
+        <button id="fontPlus" aria-label="Increase text size">A+</button>
+        <button id="glowBtn" aria-label="Toggle glow" title="Toggle glow">⚡</button>
+        <button id="textBtn" aria-label="Text-only mode" title="Text-only mode (no images/animation)">Aa</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only">Search this site</label>
+          <input type="search" id="searchInput" placeholder="Search pages..." autocomplete="off">
+          <ul id="search-results" aria-live="polite"></ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+    <nav class="breadcrumb container" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li>Biodata</li></ol></nav>
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="main" class="container">
+    <div class="page-title"><h1 class="neon-text">Biodata</h1><p>My personal information</p></div>
+
+    <nav class="card" aria-label="On this page">
+      <strong>Jump to:</strong> <a href="#peribadi">Personal</a> · <a href="#hubungan">Contact</a> · <a href="#kesihatan">Others</a> · <a href="#kata">Motivational Quote</a>
+    </nav>
+
+    <section class="split">
+      <img src="portrait.jpg" alt="Profile picture" class="portrait" style="border-radius:var(--radius)">
+      <div class="card" id="peribadi">
+        <h2>Personal Information</h2>
+        <div class="table-wrap"><table>
+          <caption>Table 1: Quick biodata</caption>
+          <tbody>
+            <tr><th scope="row">Full Name</th><td>Mohamad Ariff Farihin bin Rosli</td></tr>
+            <tr><th scope="row">UiTM Student ID</th><td>2024802136</td></tr>
+            <tr><th scope="row">Date of Birth</th><td>19 February 2006</td></tr>
+            <tr><th scope="row">Age</th><td>20</td></tr>
+            <tr><th scope="row">Place of Birth</th><td>Hospital Sultanah Aminah</td></tr>
+            <tr><th scope="row">Nationality</th><td>Malaysian</td></tr>
+            <tr><th scope="row">Religion</th><td>Islam</td></tr>
+            <tr><th scope="row">Languages</th><td>Malay, English</td></tr>
+            <tr><th scope="row">Program</th><td>Diploma in Information Management – UiTM Segamat</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <section class="card" id="hubungan">
+      <h2>Contact Information</h2>
+      <dl>
+        <dt>Address</dt><dd>Pasir Gudang</dd>
+        <dt>Phone</dt><dd>01133428834</dd>
+        <dt>Email</dt><dd><a href="mailto:2024802136@student.uitm.edu.my">2024802136@student.uitm.edu.my</a></dd>
+      </dl>
+    </section>
+
+    <section class="card" id="kesihatan">
+      <h2>SHORTS POEM</h2>
+      <p> A short Malay pantun (poem) in <code>pre</code> format:</p>
+<pre>
+Budak-budak berkejar-kejar,
+Suka-suka bermain di sana;
+Kalau kita rajin belajar,
+Tentu kita akan berjaya.
+</pre>
+      <p><del>Lazy</del> <ins>Diligent</ins> is the key to success. 
+    </section>
+
+    <section class="card" id="kata">
+      <h2>Motivational Quote</h2>
+      <blockquote>“Just do it and you will figure out on your own.”<br><cite>— Aripoo</cite></blockquote>
+      <p><a href="#top">⬆ Back to top</a></p>
+    </section>
+
+  </main>
+
+ <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 <strong>Mohamad Ariff Farihin bin Rosli</strong> – Diploma student, Universiti Teknologi MARA (UiTM). This website is an individual project for
+        <abbr title="Introduction to Web Content Management &amp; Design">IMD318</abbr> and I am fully responsible for its content.
+        <br><span>Statement of responsibility: This website was created by Mohamad Ariff Farihin bin Rosli (UiTM ID 2024802136) using a text editor only.</span></p>
+      <div class="socials">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="Instagram"></a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><img src="images/icon-tiktok.svg" alt="TikTok"></a>
+        <a href="https://github.com/ariffrosli674-sketch" target="_blank" rel="noopener" aria-label="GitHub"><img src="images/icon-github.svg" alt="GitHub"></a>
+        <a href="mailto:2024802136@student.uitm.edu.my" aria-label="Email"><img src="images/icon-email.svg" alt="Email"></a>
+      </div>
+      <div class="dates">
+        <span>📅 Created: 30 November 2026</span>
+        <span>🔄 Last updated: 30 November 2026</span>
+        <span>🗂️ Data collected: November 2026</span>
+        <span>👁️ Your visits: <strong id="visits">1</strong></span>
+        <a href="#top">⬆ Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Back to top">↑</button>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
