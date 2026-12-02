@@ -1,4 +1,4 @@
-# Neon Resume – Abdul Rahman bin Mohd Yusuf (IMD318)
+# Neon Resume – Mohamad Ariff Farihin bin Rosli (IMD318)
 
 A personal resume website built with HTML + CSS + JavaScript, in a neon black-and-purple theme.
 
